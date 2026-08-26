@@ -1,0 +1,496 @@
+{
+  "posts": [
+    {
+      "slug": "the-quiet-power-of-design-systems",
+      "title": "The Quiet Power of Design Systems",
+      "excerpt": "A good design system is invisible. It removes a thousand tiny arguments so teams can spend their energy on what actually matters.",
+      "cover": "/covers/design-systems.png",
+      "gallery": [
+        "/covers/design-systems.png",
+        "/covers/design-systems.png",
+        "/covers/design-systems.png"
+      ],
+      "category": "design",
+      "tags": [
+        "Systems",
+        "Type",
+        "Process"
+      ],
+      "authorId": "mara",
+      "date": "March 4, 2026",
+      "readTime": 7,
+      "rating": 4.8,
+      "likes": 342,
+      "featured": true,
+      "archived": false,
+      "links": [
+        {
+          "label": "The type specimen",
+          "href": "#"
+        },
+        {
+          "label": "Our token reference",
+          "href": "#"
+        }
+      ],
+      "content": [
+        "There is a particular kind of clarity that only shows up once you stop trying to force it. You gather the pieces, arrange them, step back, and wait. The work you make in that patient space tends to outlast the work you make in a hurry.",
+        "The details are not the details. They make the design, and they are what people remember long after the novelty has worn off. A single considered decision, repeated a thousand times, becomes an identity.",
+        "What follows is less a manifesto and more a set of notes from the field — the things we keep relearning, the small revelations that arrive only through practice. Take what is useful and leave the rest.",
+        "In the end, the goal was never to be clever. It was to be clear, and then, if we were lucky, to be kind. Everything else is decoration."
+      ],
+      "comments": [
+        {
+          "id": "c1",
+          "name": "Jonah Pierce",
+          "initials": "JP",
+          "color": "oklch(0.62 0.15 250)",
+          "time": "2 days ago",
+          "body": "This put words to something I have felt for years. The best system I ever used, I barely noticed."
+        },
+        {
+          "id": "c2",
+          "name": "Priya Anand",
+          "initials": "PA",
+          "color": "oklch(0.6 0.14 150)",
+          "time": "1 day ago",
+          "body": "The line about removing a thousand tiny arguments is going straight into our team wiki."
+        }
+      ],
+      "id": "Rkn5wdLDAS4"
+    },
+    {
+      "slug": "when-the-machine-disappears",
+      "title": "When the Machine Disappears",
+      "excerpt": "The most profound technologies are the ones that fade into the background of our lives. What does that mean for the things we build next?",
+      "cover": "/covers/ai-future.png",
+      "gallery": [
+        "/gallery/ai-future-1.png",
+        "/gallery/ai-future-2.png",
+        "/gallery/ai-future-3.png"
+      ],
+      "category": "technology",
+      "tags": [
+        "AI",
+        "Interfaces",
+        "Future"
+      ],
+      "authorId": "theo",
+      "date": "February 28, 2026",
+      "readTime": 9,
+      "rating": 4.6,
+      "likes": 287,
+      "featured": true,
+      "archived": false,
+      "links": [
+        {
+          "label": "The original 1991 essay",
+          "href": "#"
+        }
+      ],
+      "content": [
+        "There is a particular kind of clarity that only shows up once you stop trying to force it. You gather the pieces, arrange them, step back, and wait. The work you make in that patient space tends to outlast the work you make in a hurry.",
+        "The details are not the details. They make the design, and they are what people remember long after the novelty has worn off. A single considered decision, repeated a thousand times, becomes an identity.",
+        "What follows is less a manifesto and more a set of notes from the field — the things we keep relearning, the small revelations that arrive only through practice. Take what is useful and leave the rest.",
+        "In the end, the goal was never to be clever. It was to be clear, and then, if we were lucky, to be kind. Everything else is decoration."
+      ],
+      "comments": [
+        {
+          "id": "c1",
+          "name": "Dana Whitfield",
+          "initials": "DW",
+          "color": "oklch(0.55 0.1 290)",
+          "time": "3 days ago",
+          "body": "Calm technology feels more urgent now than ever. Great read."
+        }
+      ],
+      "id": "LxIveZmlpAg"
+    },
+    {
+      "slug": "reading-a-city-by-its-facades",
+      "title": "Reading a City by Its Facades",
+      "excerpt": "Every building is an argument about how we should live. Learn to read them and the street becomes a library.",
+      "cover": "/covers/culture-cities.png",
+      "gallery": [
+        "/gallery/culture-cities-1.png",
+        "/gallery/culture-cities-2.png",
+        "/gallery/culture-cities-3.png"
+      ],
+      "category": "culture",
+      "tags": [
+        "Architecture",
+        "Cities",
+        "Essay"
+      ],
+      "authorId": "lena",
+      "date": "February 20, 2026",
+      "readTime": 6,
+      "rating": 4.9,
+      "likes": 418,
+      "featured": true,
+      "archived": false,
+      "links": [
+        {
+          "label": "A walking map",
+          "href": "#"
+        }
+      ],
+      "content": [
+        "There is a particular kind of clarity that only shows up once you stop trying to force it. You gather the pieces, arrange them, step back, and wait. The work you make in that patient space tends to outlast the work you make in a hurry.",
+        "The details are not the details. They make the design, and they are what people remember long after the novelty has worn off. A single considered decision, repeated a thousand times, becomes an identity.",
+        "What follows is less a manifesto and more a set of notes from the field — the things we keep relearning, the small revelations that arrive only through practice. Take what is useful and leave the rest.",
+        "In the end, the goal was never to be clever. It was to be clear, and then, if we were lucky, to be kind. Everything else is decoration."
+      ],
+      "comments": [],
+      "id": "oaRKekfxdY4"
+    },
+    {
+      "slug": "north-notes-from-a-slow-journey",
+      "title": "North: Notes From a Slow Journey",
+      "excerpt": "Twelve days, four trains, and one small cabin by the water. On the quiet luxury of going nowhere fast.",
+      "cover": "/covers/nordic-travel.png",
+      "gallery": [
+        "/gallery/nordic-travel-1.png",
+        "/gallery/nordic-travel-2.png",
+        "/gallery/nordic-travel-3.png"
+      ],
+      "category": "travel",
+      "tags": [
+        "Slow travel",
+        "Nordics",
+        "Solitude"
+      ],
+      "authorId": "sol",
+      "date": "February 12, 2026",
+      "readTime": 8,
+      "rating": 4.7,
+      "likes": 198,
+      "featured": false,
+      "archived": true,
+      "links": [
+        {
+          "label": "The route, mapped",
+          "href": "#"
+        }
+      ],
+      "content": [
+        "There is a particular kind of clarity that only shows up once you stop trying to force it. You gather the pieces, arrange them, step back, and wait. The work you make in that patient space tends to outlast the work you make in a hurry.",
+        "The details are not the details. They make the design, and they are what people remember long after the novelty has worn off. A single considered decision, repeated a thousand times, becomes an identity.",
+        "What follows is less a manifesto and more a set of notes from the field — the things we keep relearning, the small revelations that arrive only through practice. Take what is useful and leave the rest.",
+        "In the end, the goal was never to be clever. It was to be clear, and then, if we were lucky, to be kind. Everything else is decoration."
+      ],
+      "comments": [
+        {
+          "id": "c1",
+          "name": "Marta Kollár",
+          "initials": "MK",
+          "color": "oklch(0.7 0.12 235)",
+          "time": "5 days ago",
+          "body": "I did a version of this last winter. Nothing resets you like a long, purposeless train ride."
+        }
+      ],
+      "id": "hpvIsjt_Dw8"
+    },
+    {
+      "slug": "the-case-for-cooking-slowly",
+      "title": "The Case for Cooking Slowly",
+      "excerpt": "Fast food promised us time and mostly took it. A seasonal argument for the pot that simmers all afternoon.",
+      "cover": "/covers/slow-food.png",
+      "gallery": [
+        "/gallery/slow-food-1.png",
+        "/gallery/slow-food-2.png",
+        "/gallery/slow-food-3.png"
+      ],
+      "category": "food",
+      "tags": [
+        "Seasonal",
+        "Ritual",
+        "Home"
+      ],
+      "authorId": "ivy",
+      "date": "February 3, 2026",
+      "readTime": 5,
+      "rating": 4.5,
+      "likes": 156,
+      "featured": false,
+      "archived": false,
+      "links": [
+        {
+          "label": "A base recipe",
+          "href": "#"
+        }
+      ],
+      "content": [
+        "There is a particular kind of clarity that only shows up once you stop trying to force it. You gather the pieces, arrange them, step back, and wait. The work you make in that patient space tends to outlast the work you make in a hurry.",
+        "The details are not the details. They make the design, and they are what people remember long after the novelty has worn off. A single considered decision, repeated a thousand times, becomes an identity.",
+        "What follows is less a manifesto and more a set of notes from the field — the things we keep relearning, the small revelations that arrive only through practice. Take what is useful and leave the rest.",
+        "In the end, the goal was never to be clever. It was to be clear, and then, if we were lucky, to be kind. Everything else is decoration."
+      ],
+      "comments": [],
+      "id": "f5lmQGK0oHk"
+    },
+    {
+      "slug": "building-with-taste-and-patience",
+      "title": "Building With Taste and Patience",
+      "excerpt": "Speed is overrated and taste is a competitive advantage. Lessons from three companies, two of them failures.",
+      "cover": "/covers/startup-craft.png",
+      "gallery": [
+        "/gallery/startup-craft-1.png",
+        "/gallery/startup-craft-2.png",
+        "/gallery/startup-craft-3.png"
+      ],
+      "category": "business",
+      "tags": [
+        "Founders",
+        "Craft",
+        "Strategy"
+      ],
+      "authorId": "raf",
+      "date": "January 26, 2026",
+      "readTime": 10,
+      "rating": 4.4,
+      "likes": 223,
+      "featured": false,
+      "archived": false,
+      "links": [
+        {
+          "label": "The teardown",
+          "href": "#"
+        },
+        {
+          "label": "Our operating principles",
+          "href": "#"
+        }
+      ],
+      "content": [
+        "There is a particular kind of clarity that only shows up once you stop trying to force it. You gather the pieces, arrange them, step back, and wait. The work you make in that patient space tends to outlast the work you make in a hurry.",
+        "The details are not the details. They make the design, and they are what people remember long after the novelty has worn off. A single considered decision, repeated a thousand times, becomes an identity.",
+        "What follows is less a manifesto and more a set of notes from the field — the things we keep relearning, the small revelations that arrive only through practice. Take what is useful and leave the rest.",
+        "In the end, the goal was never to be clever. It was to be clear, and then, if we were lucky, to be kind. Everything else is decoration."
+      ],
+      "comments": [
+        {
+          "id": "c1",
+          "name": "Grace Lindqvist",
+          "initials": "GL",
+          "color": "oklch(0.5 0.2 262)",
+          "time": "1 week ago",
+          "body": "The failures taught me more than the wins too. Thanks for writing this so honestly."
+        }
+      ],
+      "id": "bM0gDsgwwig"
+    },
+    {
+      "slug": "designing-for-deep-work",
+      "title": "Designing for Deep Work",
+      "excerpt": "The tools we use to focus are mostly designed to distract us. Here is what a calmer workspace could look like.",
+      "cover": "/covers/deep-work.png",
+      "gallery": [
+        "/gallery/deep-work-1.png",
+        "/gallery/deep-work-2.png",
+        "/gallery/deep-work-3.png"
+      ],
+      "category": "technology",
+      "tags": [
+        "Focus",
+        "Tools",
+        "Productivity"
+      ],
+      "authorId": "theo",
+      "date": "January 18, 2026",
+      "readTime": 6,
+      "rating": 4.6,
+      "likes": 179,
+      "featured": false,
+      "archived": true,
+      "links": [
+        {
+          "label": "A distraction audit",
+          "href": "#"
+        }
+      ],
+      "content": [
+        "There is a particular kind of clarity that only shows up once you stop trying to force it. You gather the pieces, arrange them, step back, and wait. The work you make in that patient space tends to outlast the work you make in a hurry.",
+        "The details are not the details. They make the design, and they are what people remember long after the novelty has worn off. A single considered decision, repeated a thousand times, becomes an identity.",
+        "What follows is less a manifesto and more a set of notes from the field — the things we keep relearning, the small revelations that arrive only through practice. Take what is useful and leave the rest.",
+        "In the end, the goal was never to be clever. It was to be clear, and then, if we were lucky, to be kind. Everything else is decoration."
+      ],
+      "comments": [],
+      "id": "TMvYiMfPQ6g"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "design",
+      "name": "Design",
+      "description": "Systems, type and the quiet decisions behind interfaces people love.",
+      "accent": "oklch(0.5 0.2 262)",
+      "id": "SKWoc4S4qNw"
+    },
+    {
+      "slug": "technology",
+      "name": "Technology",
+      "description": "How the tools we build reshape the way we think and work.",
+      "accent": "oklch(0.62 0.15 250)",
+      "id": "MfiUp7PbXvc"
+    },
+    {
+      "slug": "culture",
+      "name": "Culture",
+      "description": "Cities, architecture and the stories our surroundings tell.",
+      "accent": "oklch(0.55 0.1 290)",
+      "id": "j23kCUwG8Ig"
+    },
+    {
+      "slug": "travel",
+      "name": "Travel",
+      "description": "Slow journeys and the places that stay with you.",
+      "accent": "oklch(0.7 0.12 235)",
+      "id": "APPgG3UWcrI"
+    },
+    {
+      "slug": "food",
+      "name": "Food",
+      "description": "Seasonal cooking, rituals and the pleasure of a shared table.",
+      "accent": "oklch(0.6 0.14 150)",
+      "id": "TcnvG99BeL8"
+    },
+    {
+      "slug": "business",
+      "name": "Business",
+      "description": "Building products and teams with taste and patience.",
+      "accent": "oklch(0.45 0.16 275)",
+      "id": "0s1BXXkjIPs"
+    }
+  ],
+  "authors": [
+    {
+      "id": "mara",
+      "name": "Mara Ellison",
+      "role": "Design Lead",
+      "initials": "ME",
+      "bio": "Mara writes about design systems and spends her weekends restoring old typefaces. Previously at a small studio in Copenhagen.",
+      "color": "oklch(0.5 0.2 262)",
+      "email": "mara@example.com",
+      "twitter": "@maraellison",
+      "website": "maraellison.design",
+      "joined": "January 2020",
+      "articles": 12,
+      "location": "Copenhagen, Denmark",
+      "avatar": "/avatars/mara.jpg",
+      "interests": [
+        "Design Systems",
+        "Typography",
+        "Minimalism"
+      ]
+    },
+    {
+      "id": "theo",
+      "name": "Theo Nakamura",
+      "role": "Staff Engineer",
+      "initials": "TN",
+      "bio": "Theo is a staff engineer fascinated by the human side of machines. He believes the best technology disappears.",
+      "color": "oklch(0.62 0.15 250)",
+      "email": "theo@example.com",
+      "twitter": "@theonakamura",
+      "website": "theonakamura.dev",
+      "joined": "March 2019",
+      "articles": 18,
+      "location": "Tokyo, Japan",
+      "avatar": "/avatars/theo.jpg",
+      "interests": [
+        "AI",
+        "Human-Computer Interaction",
+        "Calm Technology"
+      ]
+    },
+    {
+      "id": "lena",
+      "name": "Lena Farrow",
+      "role": "Contributing Editor",
+      "initials": "LF",
+      "bio": "Lena is a journalist covering cities and the built environment. She has walked more than forty capitals on foot.",
+      "color": "oklch(0.55 0.1 290)",
+      "email": "lena@example.com",
+      "twitter": "@lenafarrow",
+      "website": "lenafarrow.com",
+      "joined": "June 2021",
+      "articles": 9,
+      "location": "London, UK",
+      "avatar": "/avatars/lena.jpg",
+      "interests": [
+        "Architecture",
+        "Urban Planning",
+        "History"
+      ]
+    },
+    {
+      "id": "sol",
+      "name": "Sol Ramírez",
+      "role": "Travel Writer",
+      "initials": "SR",
+      "bio": "Sol chases quiet light and slow trains. Currently writing a book about the north.",
+      "color": "oklch(0.7 0.12 235)",
+      "email": "sol@example.com",
+      "twitter": "@solramirez",
+      "website": "solramirez.travel",
+      "joined": "August 2022",
+      "articles": 7,
+      "location": "Barcelona, Spain",
+      "avatar": "/avatars/sol.jpg",
+      "interests": [
+        "Travel",
+        "Photography",
+        "Writing"
+      ]
+    },
+    {
+      "id": "ivy",
+      "name": "Ivy Chen",
+      "role": "Food Columnist",
+      "initials": "IC",
+      "bio": "Ivy cooks seasonally and writes about the rituals of the table. Her sourdough starter is nine years old.",
+      "color": "oklch(0.6 0.14 150)",
+      "email": "ivy@example.com",
+      "twitter": "@ivychen",
+      "website": "ivychen.kitchen",
+      "joined": "April 2020",
+      "articles": 14,
+      "location": "Melbourne, Australia",
+      "avatar": "/avatars/ivy.jpg",
+      "interests": [
+        "Cooking",
+        "Seasonal Food",
+        "Food Culture"
+      ]
+    },
+    {
+      "id": "raf",
+      "name": "Rafael Osei",
+      "role": "Founder",
+      "initials": "RO",
+      "bio": "Rafael has started three companies and shut down two. He writes candidly about building with taste.",
+      "color": "oklch(0.45 0.16 275)",
+      "email": "raf@example.com",
+      "twitter": "@rafaelosei",
+      "website": "rafaelosei.com",
+      "joined": "September 2018",
+      "articles": 21,
+      "location": "Accra, Ghana",
+      "avatar": "/avatars/raf.jpg",
+      "interests": [
+        "Entrepreneurship",
+        "Product Design",
+        "Leadership"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "fullname": "alishahbaz",
+      "email": "ali@gmail.com",
+      "password": "alishahbaz",
+      "id": "7hS1r7J58bo"
+    }
+  ]
+}
