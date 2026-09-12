@@ -20,7 +20,7 @@ const nav = [
   { href: "/", label: "Home" },
   { href: "/blog", label: "Blog" },
   { href: "/archived", label: "Categories" },
-  { href: "/contact", label: "Contact" },
+  { href: "/contactus", label: "ContactUs" },
 ];
 
 function NavigationBar() {

@@ -3,10 +3,9 @@ import Link from "next/link";
 const HeroHeader = () => {
   return (
     <section className="relative isolate overflow-hidden bg-background">
-      {/* Decorative background */}
       <div className="mx-auto flex min-h-[calc(100svh-4rem)] max-w-[1600px] items-center px-5 py-10 sm:px-8 sm:py-14 lg:px-12 lg:py-16">
         <div className="w-full">
-          {/* Top meta */}
+          {/* Top hero Header */}
           <div className="mb-10 flex items-center justify-between gap-6 sm:mb-14 lg:mb-16">
             <div className="flex items-center gap-3 sm:gap-4">
               <span className="font-mono text-[10px] text-primary">01</span>
@@ -20,7 +19,7 @@ const HeroHeader = () => {
             </span>
           </div>
 
-          {/* Main composition */}
+          {/* Main Content Center */}
           <div className="relative">
             {/* Desktop vertical label */}
             <div className="absolute -left-8 top-1/2 hidden -translate-y-1/2 xl:flex xl:items-center xl:gap-4">
@@ -32,7 +31,7 @@ const HeroHeader = () => {
               </div>
             </div>
 
-            {/* Heading */}
+            {/* Heading  */}
             <div className="relative z-20 max-w-312">
               <h1 className="font-serif text-[clamp(4rem,11vw,11.5rem)] font-medium leading-[0.78] tracking-[-0.075em]">
                 <span className="block">Think</span>
@@ -50,7 +49,7 @@ const HeroHeader = () => {
               </h1>
             </div>
 
-            {/* Featured image */}
+            {/* image section */}
             <div className=" relative z-10 mt-10 ml-auto aspect-16/10 w-full overflow-hidden rounded-[1.5rem] sm:mt-12 sm:aspect-16/8 sm:rounded-[2rem] lg:absolute lg:right-[3%] lg:top-[7%] lg:mt-0 lg:aspect-4/5 lg:w-[31vw] lg:max-w-470px">
               <img
                 src="/heroheaderImg.png"
@@ -66,11 +65,9 @@ const HeroHeader = () => {
 
           {/* Bottom section */}
           <div className=" relative z-30 mt-12 grid gap-8 sm:mt-14 sm:gap-10 lg:mt-16 lg:grid-cols-[1fr_auto_1fr] lg:items-end">
-            {/* Description */}
             <div className="max-w-md">
               <div className="mb-4 flex items-center gap-3">
                 <span className="h-px w-8 bg-primary" />
-
                 <span className="text-[9px] font-semibold uppercase tracking-[0.25em] text-muted-foreground">
                   About RedBlog
                 </span>
