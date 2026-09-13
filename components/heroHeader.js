@@ -60,7 +60,7 @@ const HeroHeader = () => {
                 alt="RedBlog featured story"
                 className=" object-cover grayscale transition-all duration-1000 ease-out hover:scale-105 hover:grayscale-0"
                 fill={true}
-                priority
+                preload={true}
               />
 
               {/* Image overlays */}

@@ -1,6 +1,7 @@
 {
-  "posts": [
+  "blogs": [
     {
+      "id": 1,
       "slug": "the-quiet-power-of-design-systems",
       "title": "The Quiet Power of Design Systems",
       "excerpt": "A good design system is invisible. It removes a thousand tiny arguments so teams can spend their energy on what actually matters.",
@@ -11,15 +12,11 @@
         "/covers/design-systems.png"
       ],
       "category": "design",
-      "tags": [
-        "Systems",
-        "Type",
-        "Process"
-      ],
+      "tags": ["Systems", "Type", "Process"],
       "authorId": "mara",
       "date": "March 4, 2026",
       "readTime": 7,
-      "rating": 4.8,
+      "rating": 1,
       "likes": 342,
       "featured": true,
       "archived": false,
@@ -56,10 +53,10 @@
           "time": "1 day ago",
           "body": "The line about removing a thousand tiny arguments is going straight into our team wiki."
         }
-      ],
-      "id": "Rkn5wdLDAS4"
+      ]
     },
     {
+      "id": 2,
       "slug": "when-the-machine-disappears",
       "title": "When the Machine Disappears",
       "excerpt": "The most profound technologies are the ones that fade into the background of our lives. What does that mean for the things we build next?",
@@ -70,11 +67,7 @@
         "/gallery/ai-future-3.png"
       ],
       "category": "technology",
-      "tags": [
-        "AI",
-        "Interfaces",
-        "Future"
-      ],
+      "tags": ["AI", "Interfaces", "Future"],
       "authorId": "theo",
       "date": "February 28, 2026",
       "readTime": 9,
@@ -103,10 +96,10 @@
           "time": "3 days ago",
           "body": "Calm technology feels more urgent now than ever. Great read."
         }
-      ],
-      "id": "LxIveZmlpAg"
+      ]
     },
     {
+      "id": 3,
       "slug": "reading-a-city-by-its-facades",
       "title": "Reading a City by Its Facades",
       "excerpt": "Every building is an argument about how we should live. Learn to read them and the street becomes a library.",
@@ -117,11 +110,7 @@
         "/gallery/culture-cities-3.png"
       ],
       "category": "culture",
-      "tags": [
-        "Architecture",
-        "Cities",
-        "Essay"
-      ],
+      "tags": ["Architecture", "Cities", "Essay"],
       "authorId": "lena",
       "date": "February 20, 2026",
       "readTime": 6,
@@ -141,10 +130,10 @@
         "What follows is less a manifesto and more a set of notes from the field — the things we keep relearning, the small revelations that arrive only through practice. Take what is useful and leave the rest.",
         "In the end, the goal was never to be clever. It was to be clear, and then, if we were lucky, to be kind. Everything else is decoration."
       ],
-      "comments": [],
-      "id": "oaRKekfxdY4"
+      "comments": []
     },
     {
+      "id": 4,
       "slug": "north-notes-from-a-slow-journey",
       "title": "North: Notes From a Slow Journey",
       "excerpt": "Twelve days, four trains, and one small cabin by the water. On the quiet luxury of going nowhere fast.",
@@ -155,11 +144,7 @@
         "/gallery/nordic-travel-3.png"
       ],
       "category": "travel",
-      "tags": [
-        "Slow travel",
-        "Nordics",
-        "Solitude"
-      ],
+      "tags": ["Slow travel", "Nordics", "Solitude"],
       "authorId": "sol",
       "date": "February 12, 2026",
       "readTime": 8,
@@ -188,10 +173,10 @@
           "time": "5 days ago",
           "body": "I did a version of this last winter. Nothing resets you like a long, purposeless train ride."
         }
-      ],
-      "id": "hpvIsjt_Dw8"
+      ]
     },
     {
+      "id": 5,
       "slug": "the-case-for-cooking-slowly",
       "title": "The Case for Cooking Slowly",
       "excerpt": "Fast food promised us time and mostly took it. A seasonal argument for the pot that simmers all afternoon.",
@@ -202,11 +187,7 @@
         "/gallery/slow-food-3.png"
       ],
       "category": "food",
-      "tags": [
-        "Seasonal",
-        "Ritual",
-        "Home"
-      ],
+      "tags": ["Seasonal", "Ritual", "Home"],
       "authorId": "ivy",
       "date": "February 3, 2026",
       "readTime": 5,
@@ -226,10 +207,10 @@
         "What follows is less a manifesto and more a set of notes from the field — the things we keep relearning, the small revelations that arrive only through practice. Take what is useful and leave the rest.",
         "In the end, the goal was never to be clever. It was to be clear, and then, if we were lucky, to be kind. Everything else is decoration."
       ],
-      "comments": [],
-      "id": "f5lmQGK0oHk"
+      "comments": []
     },
     {
+      "id": 6,
       "slug": "building-with-taste-and-patience",
       "title": "Building With Taste and Patience",
       "excerpt": "Speed is overrated and taste is a competitive advantage. Lessons from three companies, two of them failures.",
@@ -240,11 +221,7 @@
         "/gallery/startup-craft-3.png"
       ],
       "category": "business",
-      "tags": [
-        "Founders",
-        "Craft",
-        "Strategy"
-      ],
+      "tags": ["Founders", "Craft", "Strategy"],
       "authorId": "raf",
       "date": "January 26, 2026",
       "readTime": 10,
@@ -277,10 +254,10 @@
           "time": "1 week ago",
           "body": "The failures taught me more than the wins too. Thanks for writing this so honestly."
         }
-      ],
-      "id": "bM0gDsgwwig"
+      ]
     },
     {
+      "id": 7,
       "slug": "designing-for-deep-work",
       "title": "Designing for Deep Work",
       "excerpt": "The tools we use to focus are mostly designed to distract us. Here is what a calmer workspace could look like.",
@@ -291,11 +268,7 @@
         "/gallery/deep-work-3.png"
       ],
       "category": "technology",
-      "tags": [
-        "Focus",
-        "Tools",
-        "Productivity"
-      ],
+      "tags": ["Focus", "Tools", "Productivity"],
       "authorId": "theo",
       "date": "January 18, 2026",
       "readTime": 6,
@@ -315,52 +288,51 @@
         "What follows is less a manifesto and more a set of notes from the field — the things we keep relearning, the small revelations that arrive only through practice. Take what is useful and leave the rest.",
         "In the end, the goal was never to be clever. It was to be clear, and then, if we were lucky, to be kind. Everything else is decoration."
       ],
-      "comments": [],
-      "id": "TMvYiMfPQ6g"
+      "comments": []
     }
   ],
   "categories": [
     {
+      "id": 1,
       "slug": "design",
       "name": "Design",
       "description": "Systems, type and the quiet decisions behind interfaces people love.",
-      "accent": "oklch(0.5 0.2 262)",
-      "id": "SKWoc4S4qNw"
+      "accent": "oklch(0.5 0.2 262)"
     },
     {
+      "id": 2,
       "slug": "technology",
       "name": "Technology",
       "description": "How the tools we build reshape the way we think and work.",
-      "accent": "oklch(0.62 0.15 250)",
-      "id": "MfiUp7PbXvc"
+      "accent": "oklch(0.62 0.15 250)"
     },
     {
+      "id": 3,
       "slug": "culture",
       "name": "Culture",
       "description": "Cities, architecture and the stories our surroundings tell.",
-      "accent": "oklch(0.55 0.1 290)",
-      "id": "j23kCUwG8Ig"
+      "accent": "oklch(0.55 0.1 290)"
     },
     {
+      "id": 4,
       "slug": "travel",
       "name": "Travel",
       "description": "Slow journeys and the places that stay with you.",
-      "accent": "oklch(0.7 0.12 235)",
-      "id": "APPgG3UWcrI"
+      "accent": "oklch(0.7 0.12 235)"
     },
     {
+      "id": 5,
       "slug": "food",
       "name": "Food",
       "description": "Seasonal cooking, rituals and the pleasure of a shared table.",
-      "accent": "oklch(0.6 0.14 150)",
-      "id": "TcnvG99BeL8"
+      "accent": "oklch(0.6 0.14 150)"
     },
     {
+      "id": 6,
       "slug": "business",
       "name": "Business",
       "description": "Building products and teams with taste and patience.",
-      "accent": "oklch(0.45 0.16 275)",
-      "id": "0s1BXXkjIPs"
+      "accent": "oklch(0.45 0.16 275)"
     }
   ],
   "authors": [
@@ -378,11 +350,7 @@
       "articles": 12,
       "location": "Copenhagen, Denmark",
       "avatar": "/avatars/mara.jpg",
-      "interests": [
-        "Design Systems",
-        "Typography",
-        "Minimalism"
-      ]
+      "interests": ["Design Systems", "Typography", "Minimalism"]
     },
     {
       "id": "theo",
@@ -398,11 +366,7 @@
       "articles": 18,
       "location": "Tokyo, Japan",
       "avatar": "/avatars/theo.jpg",
-      "interests": [
-        "AI",
-        "Human-Computer Interaction",
-        "Calm Technology"
-      ]
+      "interests": ["AI", "Human-Computer Interaction", "Calm Technology"]
     },
     {
       "id": "lena",
@@ -418,11 +382,7 @@
       "articles": 9,
       "location": "London, UK",
       "avatar": "/avatars/lena.jpg",
-      "interests": [
-        "Architecture",
-        "Urban Planning",
-        "History"
-      ]
+      "interests": ["Architecture", "Urban Planning", "History"]
     },
     {
       "id": "sol",
@@ -438,11 +398,7 @@
       "articles": 7,
       "location": "Barcelona, Spain",
       "avatar": "/avatars/sol.jpg",
-      "interests": [
-        "Travel",
-        "Photography",
-        "Writing"
-      ]
+      "interests": ["Travel", "Photography", "Writing"]
     },
     {
       "id": "ivy",
@@ -458,11 +414,7 @@
       "articles": 14,
       "location": "Melbourne, Australia",
       "avatar": "/avatars/ivy.jpg",
-      "interests": [
-        "Cooking",
-        "Seasonal Food",
-        "Food Culture"
-      ]
+      "interests": ["Cooking", "Seasonal Food", "Food Culture"]
     },
     {
       "id": "raf",
@@ -478,11 +430,7 @@
       "articles": 21,
       "location": "Accra, Ghana",
       "avatar": "/avatars/raf.jpg",
-      "interests": [
-        "Entrepreneurship",
-        "Product Design",
-        "Leadership"
-      ]
+      "interests": ["Entrepreneurship", "Product Design", "Leadership"]
     }
   ],
   "users": [
