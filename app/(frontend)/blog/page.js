@@ -17,7 +17,7 @@ const BlogPage = async () => {
       author,
     };
   });
-
+  
   return (
     <div className="flex min-h-screen flex-col">
       <main className="flex-1">

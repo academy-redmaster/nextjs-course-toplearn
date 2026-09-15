@@ -5,7 +5,7 @@ const API_URL = "http://localhost:8080";
 export const getAllStories = async () => {
   const response = await fetch(`${API_URL}/blogs`);
   if (!response.ok) {
-    notFound();
+    throw new Error("Error get All Stories... try again..");
   }
   return response.json();
 };
@@ -13,7 +13,7 @@ export const getAllStories = async () => {
 export const getStory = async (blogId) => {
   const response = await fetch(`${API_URL}/blogs/${blogId}`);
   if (!response.ok) {
-    notFound();
+    throw new Error(`Error get  Stor. ${blogId} has error.. try again..`);
   }
   return response.json();
 };

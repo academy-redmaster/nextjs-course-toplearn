@@ -1,6 +1,6 @@
 import Image from "next/image";
-
 const ContactUsPage = () => {
+
   return (
     <div className="min-h-screen w-full flex flex-col gap-4 items-center justify-center">
       ContactUsPage
@@ -16,7 +16,6 @@ const ContactUsPage = () => {
         blurDataURL="/icon.png"
         // overrideSrc="/next.png"
         priority
-
       />
     </div>
   );
