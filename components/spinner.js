@@ -1,6 +1,6 @@
-export default function LoadingFrontEnd(){
-  return(
-     <div className="flex min-h-50 flex-col items-center justify-center gap-5">
+export default function SpinnerComponent() {
+  return (
+    <div className="flex min-h-[200px] flex-col items-center justify-center gap-5">
       <div className="relative size-14">
         <div className="absolute inset-0 animate-spin rounded-full border-2 border-primary/10 border-t-primary border-r-primary/60" />
         <div className="absolute inset-2 animate-[spin_1.5s_linear_infinite_reverse] rounded-full border-2 border-primary/20 border-b-primary" />
@@ -17,5 +17,5 @@ export default function LoadingFrontEnd(){
         </span>
       </div>
     </div>
-  )
+  );
 }

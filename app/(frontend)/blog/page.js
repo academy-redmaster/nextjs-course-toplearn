@@ -1,23 +1,16 @@
-import BlogCard from "@/components/blogCard";
-import { getAllAuthors, getAllStories } from "@/utils/data";
+import BlogFilters from "@/components/blogFilters";
+import SpinnerComponent from "@/components/spinner";
+import StoriesList from "@/components/storiesList";
+import { getAllCategories } from "@/utils/data";
+import { Suspense } from "react";
 
 export const metadata = {
   title: "All Stories",
   description: "Every story from the RedBlog journal.",
 };
 
-const BlogPage = async () => {
-  const stories = await getAllStories();
-  const authors = await getAllAuthors();
-  let blogWithAuthor = stories.map((story) => {
-    let author = authors.find((author) => author.id === story.authorId);
-    if (!author) return null;
-    return {
-      ...story,
-      author,
-    };
-  });
-  
+const BlogPage = async ({ searchParams }) => {
+  const categories = await getAllCategories();
   return (
     <div className="flex min-h-screen flex-col">
       <main className="flex-1">
@@ -30,14 +23,19 @@ const BlogPage = async () => {
             Every story, in one place.
           </h1>
         </section>
+        {/* filter  */}
+        <div className="mx-auto max-w-6xl">
+          <BlogFilters
+            categories={categories.map((category) => ({
+              slug: category.slug,
+              name: category.name,
+            }))}
+          />
+        </div>
         {/* stories */}
-        <section className="container mx-auto px-5 py-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {blogWithAuthor.map((blog) => (
-              <BlogCard key={blog.id} blog={blog} />
-            ))}
-          </div>
-        </section>
+        <Suspense fallback={<SpinnerComponent />}>
+          <StoriesList searchParams={searchParams} />
+        </Suspense>
       </main>
     </div>
   );
